@@ -704,7 +704,7 @@ jobs:
 
       - name: 上传 SARIF 到 Code Scanning
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@7188fc363630916deb702c7fdcf4e481b751f97a # v4.37.1
+        uses: github/codeql-action/upload-sarif@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28 # v4.37.8
         with:
           sarif_file: trivy-${{ matrix.name }}.sarif
           category: trivy-container-${{ matrix.name }}
@@ -809,7 +809,7 @@ jobs:
       - name: 上传 remote SARIF 到 Code Scanning
         if: always()
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@7188fc363630916deb702c7fdcf4e481b751f97a # v4.37.1
+        uses: github/codeql-action/upload-sarif@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28 # v4.37.8
         with:
           sarif_file: trivy-remote-${{ matrix.name }}.sarif
           category: trivy-container-remote-${{ matrix.name }}
